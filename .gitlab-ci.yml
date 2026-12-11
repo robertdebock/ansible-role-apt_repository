@@ -27,9 +27,11 @@ molecule:
       - image: "debian"
         tag: "12"
       - image: "ubuntu"
-        tag: "22.04"
+        tag: "26.04"
       - image: "ubuntu"
         tag: "24.04"
+      - image: "ubuntu"
+        tag: "22.04"
 
 galaxy:
   image: python:3.13
